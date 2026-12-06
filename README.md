@@ -9,3 +9,6 @@ The story:
 There has been a murder at an old mansion.  You are the investigator.  You
 must bring together the murder and the murder weapon to the scene of the crime
 and escape while you can.
+
+The original Fortran source is in `doc/mansion.f`. To build and play it as-is
+with gfortran, see [fortran/README.md](fortran/README.md).
